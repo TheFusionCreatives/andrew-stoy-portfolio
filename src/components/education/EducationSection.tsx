@@ -16,10 +16,6 @@ const courseworkData = {
       title: 'PSYCHOLOGY',
       color: 'blue',
       courses: [
-        { name: 'Lifespan Developmental Psychology (PSYC 107)', status: 'in-progress', desc: 'Study of human development across the lifespan, including physical, cognitive, and socioemotional changes.' },
-        { name: 'Psychology of Personality (PSYC 310)', status: 'in-progress', desc: 'Examination of major personality theories, individual differences, and psychological factors shaping identity.' },
-        { name: 'Psychology of Motivation (PSYC 315)', status: 'in-progress', desc: 'Exploration of processes that initiate, sustain, and regulate goal-directed behavior.' },
-        { name: 'Advanced Abnormal Psychology (PSYC 306)', status: 'in-progress', desc: 'In-depth study of psychological disorders, diagnosis, etiology, and evidence-based treatment.' },
         { name: 'Industrial/Organizational Psychology (PSYC 301)', status: 'completed', desc: 'Study of workplace behavior, motivation, leadership, and employee performance.' },
         { name: 'Research Methods in Psychology (PSYC 300)', status: 'completed', desc: 'Designing studies, analyzing data, and applying scientific methods to psychological research.' },
         { name: 'Psychology of Gender (PSYC 338)', status: 'completed', desc: 'Exploration of gender identity, social roles, and psychological research on gender differences.' },
@@ -86,7 +82,6 @@ const educationData = [
       'Accounting Foundations Undergraduate Certificate'
     ],
     coursework: [
-      'Psychology of Personality',
       'Research Methods in Psychology',
       'Industrial/Organizational Psychology',
       'Psychology of Gender',
@@ -687,7 +682,7 @@ export default function EducationSection() {
                               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                               </svg>
-                              Course Completions (4)
+                              Course Completions (5)
                             </h4>
                             <svg 
                               className={`w-5 h-5 text-green-primary transition-transform duration-200 ${expandedSection === 'courses' ? 'rotate-180' : ''}`} 
@@ -706,7 +701,7 @@ export default function EducationSection() {
                               transition={{ duration: 0.2 }}
                               className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-3"
                             >
-                              {['Learn CSS: Introduction', 'Intro to Large Language Models (LLMs)', 'Introduction to Back-End Programming', 'Intro to AI Programming with Windsurf'].map((course, i) => (
+                              {['Learn CSS: Introduction', 'Intro to Large Language Models (LLMs)', 'Introduction to Back-End Programming', 'Intro to AI Programming with Windsurf', 'Navigating AI Ethical Challenges and Risks'].map((course, i) => (
                                 <div key={i} className="flex items-center gap-2 p-3 rounded-lg border border-green-primary/20 bg-green-primary/5">
                                   <span className="w-2 h-2 rounded-full bg-green-primary flex-shrink-0" />
                                   <span className="text-sm text-gray-light">{course}</span>
